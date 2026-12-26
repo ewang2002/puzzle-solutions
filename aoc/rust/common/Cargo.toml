@@ -7,6 +7,6 @@ edition = "2021"
 
 [dependencies]
 num-traits = "0.2.19"
-rayon = "1.11"
-regex = "1.12"
+rayon = "1.12"
+regex = "1.13"
 
